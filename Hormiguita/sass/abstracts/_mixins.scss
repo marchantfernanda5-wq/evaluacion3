@@ -1,0 +1,4 @@
+@mixin section-padding {
+  padding: 72px 0;
+  @media (max-width: $bp-md) { padding: 56px 0; }
+}

@@ -1,0 +1,4 @@
+Reemplaza estos archivos con tus capturas reales:
+- desktop.png
+- tablet.png
+- mobile.png

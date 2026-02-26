@@ -1,0 +1,32 @@
+.page--home { background: $color-bg; }
+
+.hero {
+  @include section-padding;
+  background: linear-gradient(135deg, rgba($color-cyan, .12), rgba(255,255,255,.85));
+}
+
+.hero__eyebrow {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba($color-cyan, .12);
+  border: 1px solid rgba($color-cyan, .22);
+  font-weight: 800;
+  color: $color-blue-ink;
+  margin-bottom: 12px;
+}
+
+.hero__lead { color: $color-muted; font-size: 1.08rem; margin: 12px 0 18px; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.hero__bullets { margin: 0; padding-left: 18px; color: $color-muted; }
+.hero__bullet { margin: 4px 0; }
+
+.section { @include section-padding; }
+.section--light { background: $color-surface; }
+.section--soft { background: rgba($color-cyan, .06); }
+
+.section__head { text-align: center; margin-bottom: 34px; }
+
+.prototype__title { font-weight: 900; margin: 0 0 8px; }
+.prototype__text { color: $color-muted; }
+.prototype__img { border: 1px solid $color-border; }

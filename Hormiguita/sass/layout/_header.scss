@@ -1,0 +1,21 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba($color-surface, .92);
+  border-bottom: 1px solid $color-border;
+}
+
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand__mark {
+  width: 34px; height: 34px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 10px;
+  background: rgba($color-cyan, .14);
+  border: 1px solid rgba($color-cyan, .35);
+  color: $color-blue-ink;
+  font-weight: 900;
+}
+.brand__name { font-weight: 900; color: $color-blue-ink; }
+
+.btn--pill { border-radius: 999px; }

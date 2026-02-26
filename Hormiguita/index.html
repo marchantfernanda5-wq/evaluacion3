@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SmartBudget — Gestiona tus finanzas personales</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+
+  <meta name="description" content="Landing page de SmartBudget. HTML5 semántico, BEM, SASS 7–1 y Bootstrap 4 (local)." />
+  <!-- Bootstrap 4 (LOCAL / OFFLINE) -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <!-- CSS compilado desde SASS -->
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="page page--home">
+
+<!-- Hecho por Fernanda Figueroa -->
+<!-- Proyecto módulo #3 (Front-End) -->
+
+<!-- Header / Menú -->
+<header class="header" id="top">
+  <nav class="navbar navbar-expand-lg navbar-light header__nav">
+    <div class="container">
+      <a class="navbar-brand header__brand" href="#top" aria-label="Inicio SmartBudget">
+        <span class="brand">
+          <span class="brand__mark" aria-hidden="true">SB</span>
+          <span class="brand__name">SmartBudget</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler header__toggler" type="button" data-toggle="collapse" data-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse header__collapse" id="mainNav">
+        <ul class="navbar-nav ml-auto header__menu">
+          <li class="nav-item"><a class="nav-link header__link" href="#features">Funciones</a></li>
+          <li class="nav-item"><a class="nav-link header__link" href="#dashboard">Vista</a></li>
+          <li class="nav-item"><a class="nav-link header__link" href="#how">Cómo funciona</a></li>
+          <li class="nav-item">
+            <button class="btn btn-primary btn-sm btn--pill header__cta" type="button"
+                    data-toggle="modal" data-target="#contactModal">
+              Solicitar demo
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Sección principal">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero__content">
+          <p class="hero__eyebrow">Finanzas personales • Simple • Intuitivo</p>
+          <h1 class="hero__title">Visualiza y gestiona tu presupuesto en un solo lugar.</h1>
+          <p class="hero__lead">
+            
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn-primary btn-lg btn--pill" href="#dashboard">Ver interfaz</a>
+            <button class="btn btn-outline-primary btn-lg btn--pill" type="button"
+                    data-toggle="modal" data-target="#contactModal">
+              Contacto
+            </button>
+          </div>
+          
+        </div>
+
+        <div class="col-lg-6 hero__visual">
+          <div class="card shadow-sm hero__preview">
+            <div class="card-body">
+              <p class="mb-1"><strong>Resumen rápido</strong></p>
+              <p class="text-muted mb-3">Ejemplo por período</p>
+              <div class="row">
+                <div class="col-6 mb-3">
+                  <p class="mb-1 text-muted">Última semana</p>
+                  <p class="mb-0"><strong>$ 0,00</strong></p>
+                </div>
+                <div class="col-6 mb-3">
+                  <p class="mb-1 text-muted">Último mes</p>
+                  <p class="mb-0"><strong>$ 0,00</strong></p>
+                </div>
+              </div>
+              <p class="small text-muted mb-0">Valores referenciales.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section section--light" id="features">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Funciones</h2>
+        <p class="section__subtitle">Lo básico para empezar a registrar tus gastos.</p>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card feature h-100">
+            <div class="card-body">
+              <p class="feature__icon" aria-hidden="true">🧾</p>
+              <h3 class="feature__title">Registrar</h3>
+              <p class="feature__text mb-0">Anota un gasto en pocos segundos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card feature h-100">
+            <div class="card-body">
+              <p class="feature__icon" aria-hidden="true">📊</p>
+              <h3 class="feature__title">Totales</h3>
+              <p class="feature__text mb-0">Mira tus totales por semana, mes y 3 meses.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card feature h-100">
+            <div class="card-body">
+              <p class="feature__icon" aria-hidden="true">🏷️</p>
+              <h3 class="feature__title">Categorías</h3>
+              <p class="feature__text mb-0">Ordena tus gastos por tipo (ej: comida, transporte).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card feature h-100">
+            <div class="card-body">
+              <p class="feature__icon" aria-hidden="true">🕒</p>
+              <h3 class="feature__title">Historial</h3>
+              <p class="feature__text mb-0">Revisa lo que vas agregando y elimina si te equivocas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <section class="section section--soft" id="dashboard" aria-label="Vista de la interfaz">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Vista de interfaz</h2>
+        <p class="section__subtitle">Incluye stats, tabs y modales.</p>
+      </div>
+
+      <div class="text-center mb-4">
+        <button class="btn btn-info btn-lg btn--pill" type="button" data-toggle="modal" data-target="#addModal">
+          + Agregar gasto
+        </button>
+      </div>
+
+      <div class="row">
+        <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="card stat h-100"><div class="card-body">
+          <div class="stat__head"><h3 class="stat__title">Última semana</h3><span class="stat__badge">📅</span></div>
+          <p class="stat__value"><span id="statWeek">$ 0,00</span></p><p class="stat__meta mb-0">Últimos 7 días</p>
+        </div></div></div>
+
+        <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="card stat h-100"><div class="card-body">
+          <div class="stat__head"><h3 class="stat__title">Último mes</h3><span class="stat__badge">📈</span></div>
+          <p class="stat__value"><span id="statMonth">$ 0,00</span></p><p class="stat__meta mb-0">Últimos 30 días</p>
+        </div></div></div>
+
+        <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="card stat h-100"><div class="card-body">
+          <div class="stat__head"><h3 class="stat__title">Últimos 3 meses</h3><span class="stat__badge">💲</span></div>
+          <p class="stat__value"><span id="statQuarter">$ 0,00</span></p><p class="stat__meta mb-0">Últimos 90 días</p>
+        </div></div></div>
+
+        <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="card stat h-100"><div class="card-body">
+          <div class="stat__head"><h3 class="stat__title">Total registros</h3><span class="stat__badge">🧾</span></div>
+          <p class="stat__value"><span id="statTotalCount">0</span></p><p class="stat__meta mb-0">Movimientos</p>
+        </div></div></div>
+      </div>
+
+      <!-- Tabs (nav-pills) -->
+      <ul class="nav nav-pills justify-content-center" role="tablist">
+        <li class="nav-item"><a class="nav-link active" data-toggle="pill" href="#panel-mov" aria-selected="true">Mis movimientos</a></li>
+        <li class="nav-item"><a class="nav-link" data-toggle="pill" href="#panel-ana" aria-selected="false">Análisis</a></li>
+      </ul>
+
+      <div class="tab-content">
+        <div class="tab-pane active show" id="panel-mov" role="tabpanel">
+          <div class="card list mt-4"><div class="card-body">
+            <!-- LISTA: Movimientos (se renderiza por JS + localStorage) -->
+            <div id="movementsEmpty" class="empty__box">
+              <p class="empty__icon">🧾</p>
+              <p class="empty__title mb-1">Aún no hay movimientos registrados</p>
+              <p class="empty__text mb-0">Agrega un gasto para empezar.</p>
+            </div>
+
+            <div id="movementsList" style="display:none;">
+              <div class="row">
+                <div class="col-12">
+                  <div class="table-responsive">
+                    <table class="table" id="movementsTable" aria-label="Tabla de movimientos">
+                      <thead>
+                        <tr>
+                          <th>Fecha</th>
+                          <th>Descripción</th>
+                          <th>Categoría</th>
+                          <th class="text-right">Monto</th>
+                          <th class="text-right">Acción</th>
+                        </tr>
+                      </thead>
+                      <tbody id="movementsTbody"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+    </div></div>
+        </div>
+
+        <div class="tab-pane" id="panel-ana" role="tabpanel">
+          <div class="card analysis mt-4"><div class="card-body">
+            <h3 class="analysis__title">Resumen</h3>
+            <p class="analysis__text mb-0">Total gastado: <strong id="statTotalAmount">$ 0,00</strong>. Promedio por gasto: <strong id="statAvg">$ 0,00</strong>.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <!-- Prototipo simple (imágenes) -->
+
+      </div>
+    </section>
+
+  <!-- How -->
+  <section class="section section--light" id="how">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Cómo funciona</h2>
+        <p class="section__subtitle">Estructura lista para escalar.</p>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-4 mb-4"><div class="card step h-100"><div class="card-body">
+          <p class="step__num">1</p><h3 class="step__title">Definir categorías</h3><p class="step__text mb-0">Base para clasificar movimientos.</p>
+        </div></div></div>
+        <div class="col-lg-4 mb-4"><div class="card step h-100"><div class="card-body">
+          <p class="step__num">2</p><h3 class="step__title">Registrar movimientos</h3><p class="step__text mb-0">Formulario (modal) como componente.</p>
+        </div></div></div>
+        <div class="col-lg-4 mb-4"><div class="card step h-100"><div class="card-body">
+          <p class="step__num">3</p><h3 class="step__title">Analizar y ajustar</h3><p class="step__text mb-0">Panel de análisis con tabs.</p>
+        </div></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__copy mb-0">SmartBudget • Proyecto Módulo #3 • Interfaz responsiva • Hecho por Fernanda Figueroa.</p>
+    <a class="footer__link" href="#top">Volver arriba</a>
+  </div>
+</footer>
+
+<!-- Modal Contacto -->
+<div class="modal" id="contactModal" tabindex="-1" role="dialog" aria-labelledby="contactTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="contactTitle">Solicitar demo</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="modal-body">
+        <form id="addExpenseForm" action="#" method="post">
+          <div class="form-group"><label for="name">Nombre</label><input class="form-control" id="name" type="text" placeholder="Tu nombre"></div>
+          <div class="form-group"><label for="email">Correo</label><input class="form-control" id="email" type="email" placeholder="nombre@correo.com"></div>
+          <div class="form-group"><label for="msg">Mensaje</label><textarea class="form-control" id="msg" rows="3" placeholder="Cuéntanos qué necesitas"></textarea></div>
+          <p class="small text-muted mb-0">Formulario de ejemplo.</p>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline-secondary btn--pill" type="button" data-dismiss="modal">Cerrar</button>
+        <button class="btn btn-primary btn--pill" type="button" data-dismiss="modal">Enviar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Agregar gasto -->
+<div class="modal" id="addModal" tabindex="-1" role="dialog" aria-labelledby="addTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="addTitle">Agregar gasto</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="modal-body">
+        <form action="#" method="post">
+          <div class="form-group"><label for="desc">Descripción</label><input class="form-control" id="desc" type="text" placeholder="Ej: Café"></div>
+          <div class="form-group"><label for="amount">Monto</label><input class="form-control" id="amount" type="number" placeholder="0"></div>
+          <div class="form-group"><label for="cat">Categoría</label>
+            <select class="form-control" id="cat">
+              <option>Alimentación</option><option>Transporte</option><option>Servicios</option><option>Otros</option>
+            </select>
+          </div>
+          <p class="small text-muted mb-0">Formulario de ejemplo.</p>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline-secondary btn--pill" type="button" data-dismiss="modal">Cancelar</button>
+        <button class="btn btn-info btn--pill" type="submit" form="addExpenseForm">Guardar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- JS OFFLINE -->
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

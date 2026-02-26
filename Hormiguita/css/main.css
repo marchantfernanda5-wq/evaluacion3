@@ -1,0 +1,197 @@
+/* CSS compilado desde SASS (estructura 7–1) — SmartBudget (Módulo #3) */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; color: #0b1220; }
+.section__title { font-weight: 800; letter-spacing: -0.02em; }
+.section__subtitle { color: #5b6b7b; margin: 0; }
+.hero__title { font-weight: 900; letter-spacing: -0.03em; }
+
+.header { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.92); border-bottom: 1px solid rgba(10, 37, 64, 0.10); }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand__mark { width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; background: rgba(9,167,201,0.14); border: 1px solid rgba(9,167,201,0.35); color: #0a2540; font-weight: 900; }
+.brand__name { font-weight: 900; color: #0a2540; }
+.btn--pill { border-radius: 999px; }
+
+.footer { background:#ffffff; border-top:1px solid rgba(10,37,64,0.10); padding:20px 0; }
+.footer__inner { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+@media (max-width:768px){ .footer__inner{ flex-direction:column; align-items:flex-start; } }
+.footer__link { font-weight:700; text-decoration:none; color:#0a2540; }
+.footer__link:hover { text-decoration:none; color:#078aa6; }
+
+.feature, .stat, .step, .analysis, .list, .hero__preview { border-radius: 18px; }
+.feature__icon { width:38px; height:38px; display:inline-flex; align-items:center; justify-content:center; border-radius:12px; background:rgba(9,167,201,0.12); border:1px solid rgba(9,167,201,0.25); color:#078aa6; font-weight:900; margin-bottom:12px; }
+.stat__head { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.stat__title { font-weight:800; font-size:1rem; margin:0; color:#5b6b7b; }
+.stat__badge { width:38px; height:38px; display:inline-flex; align-items:center; justify-content:center; border-radius:999px; background:rgba(9,167,201,0.10); border:1px solid rgba(9,167,201,0.22); }
+.stat__value { font-weight:900; font-size:1.9rem; color:#078aa6; margin:14px 0 6px; }
+.stat__meta { color:#5b6b7b; font-size:.92rem; }
+.step__num { font-weight:900; color:#078aa6; margin:0 0 10px; }
+.step__title { font-weight:900; margin:0 0 8px; }
+.step__text { color:#5b6b7b; }
+.analysis__title { font-weight:900; margin:0 0 8px; }
+.analysis__text { color:#5b6b7b; }
+.empty__box { border:2px dashed rgba(9,167,201,0.35); border-radius:18px; padding:26px 18px; text-align:center; background:rgba(244,251,255,0.7); }
+.empty__icon { font-size:2.2rem; margin:0 0 8px; }
+.empty__title { font-weight:900; }
+.empty__text { color:#5b6b7b; }
+
+.page--home { background:#f4fbff; }
+.hero { padding:72px 0; background:linear-gradient(135deg, rgba(9,167,201,0.12), rgba(255,255,255,0.85)); }
+@media (max-width:768px){ .hero{ padding:56px 0; } }
+.hero__eyebrow { display:inline-block; padding:6px 12px; border-radius:999px; background:rgba(9,167,201,0.12); border:1px solid rgba(9,167,201,0.22); font-weight:800; color:#0a2540; margin-bottom:12px; }
+.hero__lead { color:#5b6b7b; font-size:1.08rem; margin:12px 0 18px; }
+.hero__actions { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:12px; }
+.hero__bullets { margin:0; padding-left:18px; color:#5b6b7b; }
+.hero__bullet { margin:4px 0; }
+
+.section { padding:72px 0; }
+@media (max-width:768px){ .section{ padding:56px 0; } }
+.section--light { background:#ffffff; }
+.section--soft { background:rgba(9,167,201,0.06); }
+.section__head { text-align:center; margin-bottom:34px; }
+
+.prototype__title { font-weight:900; margin:0 0 8px; }
+.prototype__text { color:#5b6b7b; }
+.prototype__img { border:1px solid rgba(10,37,64,0.10); }
+
+
+/* Tabla básica (offline) */
+.table{width:100%;margin-bottom:1rem;color:#0b1220;border-collapse:collapse}
+.table th,.table td{padding:.75rem;border-top:1px solid rgba(10,37,64,.10)}
+.table thead th{vertical-align:bottom;border-bottom:2px solid rgba(10,37,64,.12)}
+.table-responsive{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.text-right{text-align:right!important}
+
+
+
+}
+
+
+/* ==== Sistema tipográfico refinado (criterios de diseño web profesional) ==== */
+
+/* Cuerpo y UI: máxima legibilidad en pantallas */
+body {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+
+/* Títulos principales: fuerte jerarquía visual */
+h1, .hero__title, .section__title {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    letter-spacing: 1.2px;
+}
+
+/* Subtítulos y encabezados secundarios */
+h2, h3, .analysis__title, .stat__title {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Mejor contraste tipográfico */
+.section__subtitle,
+.analysis__text,
+.stat__meta {
+    font-weight: 500;
+}
+
+
+
+/* ==== Escala tipográfica optimizada (ratio ~1.25) ==== */
+
+h1, .hero__title {
+    font-size: 3rem; /* ~48px */
+}
+
+.section__title {
+    font-size: 2.2rem; /* ~35px */
+}
+
+h2 {
+    font-size: 1.8rem; /* ~28px */
+}
+
+h3 {
+    font-size: 1.4rem; /* ~22px */
+}
+
+body {
+    font-size: 1.1rem; /* ~17.6px */
+}
+
+.section__subtitle,
+.analysis__text,
+.stat__meta {
+    font-size: 1rem; /* 16px */
+}
+
+.stat__value {
+    font-size: 2rem; /* 32px for dashboard numbers */
+}
+
+.table th {
+    font-size: 0.95rem;
+}
+
+.table td {
+    font-size: 0.95rem;
+}
+
+
+
+/* ==== Mejora sección: Vista de interfaz ==== */
+
+.vista-interfaz .card {
+    padding: 2.5rem;
+    border-radius: 22px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-height: 220px;
+}
+
+/* Aumentar tamaño visual */
+.vista-interfaz .card h3 {
+    font-size: 1.8rem;
+}
+
+.vista-interfaz .card p {
+    font-size: 1.1rem;
+}
+
+/* Efecto de realce */
+.vista-interfaz .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Borde sutil verde coherente con header */
+.vista-interfaz .card {
+    border: 2px solid rgba(168, 213, 186, 0.6);
+}
+
+
+
+/* ==== Fondo azul marino profundo en zonas superiores ==== */
+
+.header,
+.hero,
+.top-bar {
+    background-color: #0A2540; /* azul marino profundo */
+    color: #ffffff;
+}
+
+.header a,
+.hero a,
+.header h1,
+.header h2,
+.header h3 {
+    color: #ffffff;
+}
+
+
+
+/* Ajuste visual: icons en cards de funciones */
+.feature__icon{font-size:1.4rem;line-height:1;}
